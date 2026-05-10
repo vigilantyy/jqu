@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Wallpapers</title>
+    <!-- jQuery Mobile CDN -->
+    <link rel="stylesheet" href="https://code.jquery.com/mobile/1.4.5/jquery.mobile-1.4.5.min.css">
+    <script src="https://code.jquery.com/jquery-1.12.4.min.js"></script>
+    <script src="https://code.jquery.com/mobile/1.4.5/jquery.mobile-1.4.5.min.js"></script>
+    <style>
+        /* Inline styles for wallpaper grid */
+        .wallpaper-thumb { width:100%; height:150px; object-fit:cover; border-radius:6px; margin-bottom:10px; }
+        .full-img { width:100%; height:auto; max-height:80vh; object-fit:contain; display:block; margin:0 auto; }
+    </style>
+</head>
+<body>
+
+    <!-- HOME PAGE -->
+    <div data-role="page" id="home">
+        <div data-role="header" data-position="fixed">
+            <h1>Wallpapers</h1>
+            <a href="register.html" data-icon="power" class="ui-btn-right">Logout</a>
+            <div data-role="navbar">
+                <ul>
+                    <li><a href="home.html" data-icon="home" class="ui-btn-active">Home</a></li>
+                    <li><a href="about.html" data-icon="info" data-transition="slide">About</a></li>
+                </ul>
+            </div>
+        </div>
+        <div data-role="content">
+            <h2>Browse Wallpapers</h2>
+            <!-- 2-column grid -->
+            <div class="ui-grid-a">
+                <div class="ui-block-a">
+                    <a href="#v1" data-transition="pop"><img src="images/wallpaper1.jpg" class="wallpaper-thumb"></a>
+                </div>
+                <div class="ui-block-b">
+                    <a href="#v2" data-transition="pop"><img src="images/wallpaper2.jpg" class="wallpaper-thumb"></a>
+                </div>
+                <div class="ui-block-a">
+                    <a href="#v3" data-transition="pop"><img src="images/wallpaper3.jpg" class="wallpaper-thumb"></a>
+                </div>
+                <div class="ui-block-b">
+                    <a href="#v4" data-transition="pop"><img src="images/wallpaper4.jpg" class="wallpaper-thumb"></a>
+                </div>
+                <div class="ui-block-a">
+                    <a href="#v5" data-transition="pop"><img src="images/wallpaper5.jpg" class="wallpaper-thumb"></a>
+                </div>
+                <div class="ui-block-b">
+                    <a href="#v6" data-transition="pop"><img src="images/wallpaper6.jpg" class="wallpaper-thumb"></a>
+                </div>
+                <div class="ui-block-a">
+                    <a href="#v7" data-transition="pop"><img src="images/wallpaper7.jpg" class="wallpaper-thumb"></a>
+                </div>
+            </div>
+        </div>
+        <div data-role="footer" data-position="fixed">
+            <h4>&copy; 2026 Wallpapers App</h4>
+        </div>
+    </div>
+
+    <!-- 7 VIEW PAGES (one per wallpaper) -->
+    <div data-role="page" id="v1"><div data-role="header" data-position="fixed"><a href="#home" data-icon="back" data-direction="reverse">Back</a><h1>Wallpaper 1</h1></div><div data-role="content" class="ui-content" style="text-align:center"><img src="images/wallpaper1.jpg" class="full-img"></div></div>
+    <div data-role="page" id="v2"><div data-role="header" data-position="fixed"><a href="#home" data-icon="back" data-direction="reverse">Back</a><h1>Wallpaper 2</h1></div><div data-role="content" class="ui-content" style="text-align:center"><img src="images/wallpaper2.jpg" class="full-img"></div></div>
+    <div data-role="page" id="v3"><div data-role="header" data-position="fixed"><a href="#home" data-icon="back" data-direction="reverse">Back</a><h1>Wallpaper 3</h1></div><div data-role="content" class="ui-content" style="text-align:center"><img src="images/wallpaper3.jpg" class="full-img"></div></div>
+    <div data-role="page" id="v4"><div data-role="header" data-position="fixed"><a href="#home" data-icon="back" data-direction="reverse">Back</a><h1>Wallpaper 4</h1></div><div data-role="content" class="ui-content" style="text-align:center"><img src="images/wallpaper4.jpg" class="full-img"></div></div>
+    <div data-role="page" id="v5"><div data-role="header" data-position="fixed"><a href="#home" data-icon="back" data-direction="reverse">Back</a><h1>Wallpaper 5</h1></div><div data-role="content" class="ui-content" style="text-align:center"><img src="images/wallpaper5.jpg" class="full-img"></div></div>
+    <div data-role="page" id="v6"><div data-role="header" data-position="fixed"><a href="#home" data-icon="back" data-direction="reverse">Back</a><h1>Wallpaper 6</h1></div><div data-role="content" class="ui-content" style="text-align:center"><img src="images/wallpaper6.jpg" class="full-img"></div></div>
+    <div data-role="page" id="v7"><div data-role="header" data-position="fixed"><a href="#home" data-icon="back" data-direction="reverse">Back</a><h1>Wallpaper 7</h1></div><div data-role="content" class="ui-content" style="text-align:center"><img src="images/wallpaper7.jpg" class="full-img"></div></div>
+
+    <script>
+        // Tap event feedback on thumbnails
+        $(document).on("pagecreate", "#home", function () {
+            $(".wallpaper-thumb").on("tap", function () {
+                $(this).css("border", "3px solid #3388cc");
+            });
+        });
+    </script>
+</body>
+</html>
